@@ -1,0 +1,25 @@
+# build output
+*.obj
+*.asi
+*.lib
+*.exp
+*.cso
+*.exe
+*.pdb
+*.ilk
+
+# game data and work files (copyrighted / huge) - never commit
+work/
+*.POD
+*.pod
+*.TEX
+*.BFM
+*.SKB
+*.SMB
+*.BST
+*.MSN
+*.bmp
+*.png
+*.mp4
+
+node_modules/
